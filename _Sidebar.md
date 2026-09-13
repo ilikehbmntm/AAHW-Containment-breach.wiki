@@ -1,0 +1,1 @@
+So. If SCP CB ever becomes paid (Which dont worry. that will never happen), this will just become piracy,
